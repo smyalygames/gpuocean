@@ -289,7 +289,7 @@ if norkyst_url is not None:
         kwargs: dict[str, Any] = getInitialConditionsNorKystCases(norkyst_url, case_name,
                                                                   download_data=cache_norkyst,
                                                                   timestep_indices=timestep_indices,
-                                                                  cache_dir=cache_norkyst)
+                                                                  cache_dir=norkyst_dir)
     else:
         kwargs = None
 
